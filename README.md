@@ -1,4 +1,4 @@
-## Assignment 
+## Assignment 2
 # Fundamentals in Programming
 
 Name: John Daka
